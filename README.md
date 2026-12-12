@@ -182,9 +182,9 @@ docs/                   skrinshotlar
 
 | Rol | Ism familiya |
 |---|---|
-| Matematik-tahlilchi |  |
-| Algoritm dasturchisi |  |
-| UI / vizualizator |  |
-| Tester va kotib |  |
+| Matematik-tahlilchi | Murodalieva Ziyoda  |
+| Algoritm dasturchisi | Quvondiqov Valijon |
+| UI / vizualizator | Quvondiqov Valijon |
+| Tester va kotib | Shohjaxon Jabbarov |
 
 Taqdimot: «BFS va graflar: EV Graph Router» (10 slayd).
