@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EV Graph Router — Toshkent ZES</title>
+<meta name="description" content="Diskret tuzilmalar: graflar (BFS, DFS, qoplovchi daraxt, Dijkstra) asosida elektromobil uchun zaryad stansiyasini tanlash.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>⚡ EV Graph Router</h1>
+    <p class="sub" data-i="sub"></p>
+  </div>
+  <div class="top-actions">
+    <button id="rand" class="btn" data-i="random"></button>
+    <div class="seg" role="group" aria-label="Language">
+      <button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="map-col">
+    <div class="map-card">
+      <svg id="map" viewBox="0 0 1000 620" role="img" aria-label="Map"></svg>
+      <div class="legend">
+        <span><i class="dot free"></i><b data-i="lg_free"></b></span>
+        <span><i class="dot soon"></i><b data-i="lg_soon"></b></span>
+        <span><i class="dot busy"></i><b data-i="lg_busy"></b></span>
+        <span><i class="dot junc"></i><b data-i="lg_junc"></b></span>
+        <span class="hint" data-i="hint"></span>
+      </div>
+    </div>
+    <details class="card matrix">
+      <summary data-i="matrix"></summary>
+      <div id="matrix" class="matrix-scroll"></div>
+    </details>
+  </section>
+
+  <aside class="side">
+    <div class="card controls">
+      <label><span data-i="car"></span>
+        <select id="car"></select>
+      </label>
+      <label><span><span data-i="soc"></span>: <b id="socv"></b>%</span>
+        <input id="soc" type="range" min="6" max="100">
+      </label>
+      <label><span><span data-i="temp"></span>: <b id="tempv"></b>°C</span>
+        <input id="temp" type="range" min="-15" max="45">
+      </label>
+      <div class="kv" id="range"></div>
+      <div class="sel">
+        <div><small data-i="start"></small><b id="startv"></b></div>
+        <div><small data-i="target"></small><b id="targetv"></b></div>
+      </div>
+    </div>
+
+    <nav class="tabs" id="tabs" role="tablist"></nav>
+
+    <div class="card result">
+      <div id="result"></div>
+      <div class="player" id="player">
+        <button id="prev" class="btn ghost" aria-label="prev">◀</button>
+        <button id="play" class="btn" data-i="play"></button>
+        <button id="next" class="btn ghost" aria-label="next">▶</button>
+        <input id="seek" type="range" min="0" value="0">
+      </div>
+    </div>
+  </aside>
+</main>
+
+<footer class="foot">
+  <span data-i="foot"></span>
+</footer>
+
+<script src="graph.js"></script>
+<script src="data.js"></script>
+<script src="ev.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
